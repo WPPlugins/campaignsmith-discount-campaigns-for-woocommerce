@@ -1,0 +1,939 @@
+# Copyright (C) 2026 softwarencoder
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: CampaignSmith – Discount Campaigns for WooCommerce 1.0.1\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/campaignsmith-discount-campaigns-for-woocommerce\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-11-28T20:04:54+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: campaignsmith-discount-campaigns-for-woocommerce\n"
+
+#. Plugin Name of the plugin
+#: campaignsmith-discount-campaigns-for-woocommerce.php
+msgid "CampaignSmith – Discount Campaigns for WooCommerce"
+msgstr ""
+
+#. Description of the plugin
+#: campaignsmith-discount-campaigns-for-woocommerce.php
+msgid "Create buy-N-pay-M, spend-X-save-Y, cheapest-item, payment method and fixed discount campaigns in bulk for WooCommerce, show them on products and measure the sales they bring."
+msgstr ""
+
+#. Author of the plugin
+#: campaignsmith-discount-campaigns-for-woocommerce.php
+msgid "softwarencoder"
+msgstr ""
+
+#. Author URI of the plugin
+#: campaignsmith-discount-campaigns-for-woocommerce.php
+msgid "https://profiles.wordpress.org/softwarencoder/"
+msgstr ""
+
+#: includes/class-admin.php:43
+#: includes/class-admin.php:44
+#: includes/class-admin.php:57
+#: includes/class-admin.php:67
+#: includes/class-admin.php:183
+msgid "Campaigns"
+msgstr ""
+
+#: includes/class-admin.php:57
+msgid "This page needs JavaScript."
+msgstr ""
+
+#: includes/class-admin.php:79
+msgid "Create a campaign for the selected products"
+msgstr ""
+
+#. translators: %s: number. Percentage format, e.g. "%s%%" gives 30% and "%%%s" gives %30.
+#: includes/class-admin.php:164
+#: includes/class-format.php:42
+#, php-format
+msgctxt "percentage format"
+msgid "%s%%"
+msgstr ""
+
+#: includes/class-admin.php:184
+msgid "Create, schedule and measure the campaigns of your store."
+msgstr ""
+
+#: includes/class-admin.php:185
+msgid "New campaign"
+msgstr ""
+
+#: includes/class-admin.php:186
+msgid "Edit campaign"
+msgstr ""
+
+#: includes/class-admin.php:187
+msgid "Settings"
+msgstr ""
+
+#: includes/class-admin.php:188
+msgid "Close"
+msgstr ""
+
+#: includes/class-admin.php:189
+msgid "Cancel"
+msgstr ""
+
+#: includes/class-admin.php:190
+msgid "Save campaign"
+msgstr ""
+
+#: includes/class-admin.php:191
+msgid "Save settings"
+msgstr ""
+
+#: includes/class-admin.php:192
+msgid "Campaign saved."
+msgstr ""
+
+#: includes/class-admin.php:193
+msgid "Settings saved."
+msgstr ""
+
+#: includes/class-admin.php:194
+msgid "Campaign deleted."
+msgstr ""
+
+#: includes/class-admin.php:195
+msgid "Campaign copied. The copy is passive until you switch it on."
+msgstr ""
+
+#: includes/class-admin.php:196
+msgid "Campaigns updated."
+msgstr ""
+
+#: includes/class-admin.php:197
+msgid "Something went wrong. Please try again."
+msgstr ""
+
+#: includes/class-admin.php:198
+msgid "Try again"
+msgstr ""
+
+#: includes/class-admin.php:199
+msgid "Loading…"
+msgstr ""
+
+#: includes/class-admin.php:200
+msgid "All"
+msgstr ""
+
+#: includes/class-admin.php:201
+msgid "Active"
+msgstr ""
+
+#: includes/class-admin.php:202
+msgid "Scheduled"
+msgstr ""
+
+#: includes/class-admin.php:203
+msgid "Passive"
+msgstr ""
+
+#: includes/class-admin.php:204
+msgid "Ended"
+msgstr ""
+
+#: includes/class-admin.php:205
+msgid "Past"
+msgstr ""
+
+#: includes/class-admin.php:206
+msgid "Search campaigns"
+msgstr ""
+
+#: includes/class-admin.php:207
+msgid "All types"
+msgstr ""
+
+#: includes/class-admin.php:208
+#: includes/class-cart.php:302
+#: includes/class-cart.php:463
+msgid "Campaign"
+msgstr ""
+
+#: includes/class-admin.php:209
+msgid "Dates"
+msgstr ""
+
+#: includes/class-admin.php:210
+msgid "Status"
+msgstr ""
+
+#: includes/class-admin.php:211
+msgid "Views"
+msgstr ""
+
+#: includes/class-admin.php:212
+msgid "Orders"
+msgstr ""
+
+#: includes/class-admin.php:213
+#: includes/class-admin.php:343
+msgid "Sales"
+msgstr ""
+
+#: includes/class-admin.php:214
+msgid "Product"
+msgstr ""
+
+#: includes/class-admin.php:215
+msgid "Units"
+msgstr ""
+
+#: includes/class-admin.php:216
+msgid "Conversion"
+msgstr ""
+
+#: includes/class-admin.php:217
+msgid "No end date"
+msgstr ""
+
+#: includes/class-admin.php:218
+msgid "Immediately"
+msgstr ""
+
+#: includes/class-admin.php:219
+msgid "Select"
+msgstr ""
+
+#: includes/class-admin.php:220
+msgid "Select all"
+msgstr ""
+
+#: includes/class-admin.php:221
+msgid "Campaign on or off"
+msgstr ""
+
+#: includes/class-admin.php:222
+msgid "Edit"
+msgstr ""
+
+#: includes/class-admin.php:223
+msgid "Results"
+msgstr ""
+
+#: includes/class-admin.php:224
+msgid "Copy"
+msgstr ""
+
+#: includes/class-admin.php:225
+msgid "Delete"
+msgstr ""
+
+#: includes/class-admin.php:226
+msgid "Switch on"
+msgstr ""
+
+#: includes/class-admin.php:227
+msgid "Switch off"
+msgstr ""
+
+#. translators: %s: number of campaigns.
+#. translators: %s: number of items.
+#: includes/class-admin.php:229
+#: includes/class-admin.php:311
+#, php-format
+msgid "%s selected"
+msgstr ""
+
+#. translators: %s: campaign name.
+#: includes/class-admin.php:231
+#, php-format
+msgid "Delete \"%s\" and all of its results? This cannot be undone."
+msgstr ""
+
+#. translators: %s: number of campaigns.
+#: includes/class-admin.php:233
+#, php-format
+msgid "Delete %s campaigns and all of their results? This cannot be undone."
+msgstr ""
+
+#: includes/class-admin.php:234
+msgid "You have unsaved changes. Close anyway?"
+msgstr ""
+
+#: includes/class-admin.php:235
+msgid "No campaigns yet"
+msgstr ""
+
+#: includes/class-admin.php:236
+msgid "Create your first campaign here, or select products in the product list and choose \"Create a campaign for the selected products\" under bulk actions."
+msgstr ""
+
+#: includes/class-admin.php:237
+msgid "No campaigns match these filters."
+msgstr ""
+
+#: includes/class-admin.php:238
+msgid "Previous"
+msgstr ""
+
+#: includes/class-admin.php:239
+msgid "Next"
+msgstr ""
+
+#. translators: 1: current page, 2: number of pages.
+#: includes/class-admin.php:241
+#, php-format
+msgid "Page %1$s of %2$s"
+msgstr ""
+
+#: includes/class-admin.php:242
+msgid "Running campaigns"
+msgstr ""
+
+#: includes/class-admin.php:243
+msgid "Campaign sales"
+msgstr ""
+
+#: includes/class-admin.php:244
+msgid "Campaign orders"
+msgstr ""
+
+#: includes/class-admin.php:245
+#: includes/class-admin.php:344
+msgid "Discount given"
+msgstr ""
+
+#: includes/class-admin.php:246
+#: includes/class-admin.php:339
+msgid "Product views"
+msgstr ""
+
+#: includes/class-admin.php:247
+msgid "Last 30 days"
+msgstr ""
+
+#: includes/class-admin.php:248
+msgid "Right now"
+msgstr ""
+
+#: includes/class-admin.php:250
+msgid "Campaign name"
+msgstr ""
+
+#: includes/class-admin.php:251
+msgid "E.g. Buy 3 Pay 2 – T-shirts"
+msgstr ""
+
+#: includes/class-admin.php:252
+msgid "Campaign type"
+msgstr ""
+
+#: includes/class-admin.php:253
+msgid "Buy N, pay M"
+msgstr ""
+
+#: includes/class-admin.php:254
+msgid "Cheapest item discount"
+msgstr ""
+
+#: includes/class-admin.php:255
+msgid "Discount per amount spent"
+msgstr ""
+
+#: includes/class-admin.php:256
+msgid "E.g. 500 off for every 3,000 spent."
+msgstr ""
+
+#: includes/class-admin.php:257
+msgid "Amount spent"
+msgstr ""
+
+#: includes/class-admin.php:258
+#: includes/class-admin.php:296
+msgid "Discount"
+msgstr ""
+
+#: includes/class-admin.php:259
+msgid "Maximum discount per order (optional)"
+msgstr ""
+
+#: includes/class-admin.php:260
+msgid "Leave empty for no limit."
+msgstr ""
+
+#: includes/class-admin.php:261
+msgid "Repeating (for every step)"
+msgstr ""
+
+#: includes/class-admin.php:262
+msgid "Once, when the amount is reached"
+msgstr ""
+
+#: includes/class-admin.php:263
+msgid "Counts the campaign products in the cart, after any other campaign discounts."
+msgstr ""
+
+#. translators: 1: cart total, 2: discount.
+#: includes/class-admin.php:265
+#, php-format
+msgid "%1$s → %2$s off"
+msgstr ""
+
+#. translators: 1: discount, 2: amount to spend.
+#. translators: 1: discount such as 500 TL, 2: amount to spend such as 3,000 TL.
+#: includes/class-admin.php:267
+#: includes/class-campaign.php:538
+#, php-format
+msgid "%1$s off every %2$s"
+msgstr ""
+
+#. translators: 1: discount, 2: amount to spend.
+#. translators: 1: discount such as 500 TL, 2: amount to spend such as 3,000 TL.
+#: includes/class-admin.php:269
+#: includes/class-campaign.php:536
+#, php-format
+msgid "%1$s off orders of %2$s"
+msgstr ""
+
+#: includes/class-admin.php:270
+#: includes/class-campaign.php:553
+msgid "Payment method discount"
+msgstr ""
+
+#: includes/class-admin.php:271
+msgid "Fixed discount"
+msgstr ""
+
+#: includes/class-admin.php:272
+msgid "E.g. buy 3 pay 2. The cheapest ones are free."
+msgstr ""
+
+#: includes/class-admin.php:273
+msgid "E.g. buy 2, get 50% off the cheaper one."
+msgstr ""
+
+#: includes/class-admin.php:274
+msgid "E.g. 5% off with bank transfer, 10% off by card."
+msgstr ""
+
+#: includes/class-admin.php:275
+msgid "E.g. 30% or 100 off the price of each product."
+msgstr ""
+
+#: includes/class-admin.php:276
+msgid "Buy (quantity)"
+msgstr ""
+
+#: includes/class-admin.php:277
+msgid "Pay (quantity)"
+msgstr ""
+
+#: includes/class-admin.php:278
+msgid "Discount on the cheapest (%)"
+msgstr ""
+
+#: includes/class-admin.php:279
+msgid "Repeat mode"
+msgstr ""
+
+#: includes/class-admin.php:280
+msgid "Repeating (every N items)"
+msgstr ""
+
+#: includes/class-admin.php:281
+msgid "Once per cart"
+msgstr ""
+
+#. translators: 1: quantity in the cart, 2: paid quantity.
+#: includes/class-admin.php:283
+#, php-format
+msgid "Buy %1$s pay %2$s"
+msgstr ""
+
+#. translators: 1: quantity in the cart, 2: discounted quantity.
+#: includes/class-admin.php:285
+#, php-format
+msgid "%1$s in the cart: cheapest %2$s discounted"
+msgstr ""
+
+#: includes/class-admin.php:286
+msgid "In the cart:"
+msgstr ""
+
+#: includes/class-admin.php:287
+msgid "Payment methods and discounts"
+msgstr ""
+
+#: includes/class-admin.php:288
+msgid "Payment method"
+msgstr ""
+
+#: includes/class-admin.php:289
+msgid "Add payment method"
+msgstr ""
+
+#: includes/class-admin.php:290
+msgid "Remove"
+msgstr ""
+
+#: includes/class-admin.php:291
+msgid "Choose…"
+msgstr ""
+
+#: includes/class-admin.php:292
+msgid "disabled"
+msgstr ""
+
+#: includes/class-admin.php:293
+msgid "Discount type"
+msgstr ""
+
+#: includes/class-admin.php:294
+msgid "Percentage (%)"
+msgstr ""
+
+#: includes/class-admin.php:295
+msgid "Fixed amount"
+msgstr ""
+
+#: includes/class-admin.php:297
+msgid "Products cheaper than this amount keep their price."
+msgstr ""
+
+#: includes/class-admin.php:298
+msgid "A fixed amount is taken once from the total of the campaign products."
+msgstr ""
+
+#: includes/class-admin.php:299
+msgid "Applies to"
+msgstr ""
+
+#: includes/class-admin.php:300
+msgid "All products"
+msgstr ""
+
+#: includes/class-admin.php:301
+msgid "Categories"
+msgstr ""
+
+#: includes/class-admin.php:302
+msgid "Brands"
+msgstr ""
+
+#: includes/class-admin.php:303
+msgid "Selected products"
+msgstr ""
+
+#: includes/class-admin.php:304
+msgid "Search categories"
+msgstr ""
+
+#: includes/class-admin.php:305
+msgid "Search brands"
+msgstr ""
+
+#: includes/class-admin.php:306
+msgid "Search products by name or SKU"
+msgstr ""
+
+#: includes/class-admin.php:307
+msgid "Nothing found."
+msgstr ""
+
+#: includes/class-admin.php:308
+msgid "This store has no brand taxonomy."
+msgstr ""
+
+#: includes/class-admin.php:309
+msgid "Clear all"
+msgstr ""
+
+#. translators: %s: number of further items.
+#: includes/class-admin.php:313
+#, php-format
+msgid "and %s more"
+msgstr ""
+
+#: includes/class-admin.php:314
+msgid "Start date"
+msgstr ""
+
+#: includes/class-admin.php:315
+msgid "End date"
+msgstr ""
+
+#. translators: %s: timezone.
+#: includes/class-admin.php:317
+#, php-format
+msgid "Leave empty to start immediately or to run without an end. Timezone: %s. The campaign switches itself off at the end date."
+msgstr ""
+
+#: includes/class-admin.php:318
+msgid "Badge text"
+msgstr ""
+
+#: includes/class-admin.php:319
+msgid "Shown to shoppers. Leave empty to use the automatic text."
+msgstr ""
+
+#: includes/class-admin.php:320
+#: includes/class-admin.php:362
+msgid "Badge color"
+msgstr ""
+
+#: includes/class-admin.php:321
+msgid "Use the default color"
+msgstr ""
+
+#: includes/class-admin.php:322
+msgid "Show this campaign on products"
+msgstr ""
+
+#: includes/class-admin.php:323
+msgid "Skip products that are already on sale"
+msgstr ""
+
+#: includes/class-admin.php:324
+msgid "Can be combined with other campaigns"
+msgstr ""
+
+#: includes/class-admin.php:325
+msgid "Two campaigns meet on a product only if both allow it. Otherwise the fixed discount, then the quantity campaign, takes precedence."
+msgstr ""
+
+#: includes/class-admin.php:326
+msgid "Campaign is active"
+msgstr ""
+
+#: includes/class-admin.php:327
+msgid "Rules"
+msgstr ""
+
+#: includes/class-admin.php:328
+#: includes/class-admin.php:350
+msgid "Products"
+msgstr ""
+
+#: includes/class-admin.php:329
+msgid "Schedule"
+msgstr ""
+
+#: includes/class-admin.php:330
+msgid "Appearance and options"
+msgstr ""
+
+#: includes/class-admin.php:331
+msgid "Shoppers will see"
+msgstr ""
+
+#. translators: 1: quantity to buy, 2: discount.
+#: includes/class-admin.php:333
+#, php-format
+msgid "Buy %1$s, %2$s off the cheapest"
+msgstr ""
+
+#. translators: %s: discount.
+#. translators: %s: discount such as 30% or 100 TL.
+#: includes/class-admin.php:335
+#: includes/class-campaign.php:545
+#, php-format
+msgid "%s off"
+msgstr ""
+
+#. translators: 1: discount, 2: payment method.
+#. translators: 1: discount such as 5%, 2: payment method name.
+#: includes/class-admin.php:337
+#: includes/class-campaign.php:551
+#, php-format
+msgid "%1$s off with %2$s"
+msgstr ""
+
+#: includes/class-admin.php:340
+msgid "Share of all views"
+msgstr ""
+
+#: includes/class-admin.php:341
+msgid "Paid orders"
+msgstr ""
+
+#: includes/class-admin.php:342
+msgid "Orders per view"
+msgstr ""
+
+#: includes/class-admin.php:345
+msgid "Units sold"
+msgstr ""
+
+#: includes/class-admin.php:346
+msgid "Sales per order"
+msgstr ""
+
+#: includes/class-admin.php:347
+msgid "Awaiting payment"
+msgstr ""
+
+#: includes/class-admin.php:348
+msgid "Views per day"
+msgstr ""
+
+#: includes/class-admin.php:349
+msgid "Sales per day"
+msgstr ""
+
+#: includes/class-admin.php:351
+msgid "Sales include tax and count paid orders net of refunds. When campaigns are combined, the same sale appears under each of them."
+msgstr ""
+
+#: includes/class-admin.php:352
+msgid "No views or sales recorded yet."
+msgstr ""
+
+#: includes/class-admin.php:354
+msgid "Display on the store"
+msgstr ""
+
+#: includes/class-admin.php:355
+msgid "Show campaign badges in product lists"
+msgstr ""
+
+#: includes/class-admin.php:356
+msgid "Show campaign details on product pages"
+msgstr ""
+
+#: includes/class-admin.php:357
+msgid "Show the campaign name under cart items"
+msgstr ""
+
+#: includes/class-admin.php:358
+msgid "Badge position"
+msgstr ""
+
+#: includes/class-admin.php:359
+msgid "On the image, left"
+msgstr ""
+
+#: includes/class-admin.php:360
+msgid "On the image, right"
+msgstr ""
+
+#: includes/class-admin.php:361
+msgid "Below the image"
+msgstr ""
+
+#: includes/class-admin.php:363
+msgid "Badge text color"
+msgstr ""
+
+#: includes/class-admin.php:364
+msgid "Behavior"
+msgstr ""
+
+#: includes/class-admin.php:365
+msgid "Campaigns also apply when the shopper uses a coupon code"
+msgstr ""
+
+#: includes/class-admin.php:366
+msgid "Fixed discounts are part of the price and always apply."
+msgstr ""
+
+#: includes/class-admin.php:367
+msgid "Count product views"
+msgstr ""
+
+#: includes/class-admin.php:368
+msgid "Anonymous counters only. Views of store staff are not counted."
+msgstr ""
+
+#: includes/class-admin.php:369
+msgid "Brand taxonomy"
+msgstr ""
+
+#: includes/class-admin.php:370
+msgid "Detect automatically"
+msgstr ""
+
+#: includes/class-admin.php:371
+msgid "Data"
+msgstr ""
+
+#: includes/class-admin.php:372
+msgid "Delete all campaigns and results when the plugin is deleted"
+msgstr ""
+
+#: includes/class-campaign.php:153
+msgid "Give the campaign a name."
+msgstr ""
+
+#: includes/class-campaign.php:158
+msgid "Choose a campaign type."
+msgstr ""
+
+#: includes/class-campaign.php:168
+msgid "Select at least one item."
+msgstr ""
+
+#: includes/class-campaign.php:193
+msgid "Enter a valid date."
+msgstr ""
+
+#: includes/class-campaign.php:198
+msgid "The end date must be after the start date."
+msgstr ""
+
+#: includes/class-campaign.php:204
+msgid "Please check the highlighted fields."
+msgstr ""
+
+#: includes/class-campaign.php:231
+#: includes/class-campaign.php:246
+msgid "Enter a number between 2 and 999."
+msgstr ""
+
+#: includes/class-campaign.php:234
+msgid "Enter 1 or more."
+msgstr ""
+
+#: includes/class-campaign.php:236
+msgid "The paid quantity must be smaller than the bought quantity."
+msgstr ""
+
+#: includes/class-campaign.php:259
+msgid "The discount must be smaller than the amount spent."
+msgstr ""
+
+#: includes/class-campaign.php:262
+msgid "The maximum cannot be smaller than one discount step."
+msgstr ""
+
+#: includes/class-campaign.php:284
+msgid "Choose a payment method on every row."
+msgstr ""
+
+#: includes/class-campaign.php:288
+msgid "Each payment method can be added only once."
+msgstr ""
+
+#: includes/class-campaign.php:299
+msgid "Add at least one payment method."
+msgstr ""
+
+#: includes/class-campaign.php:321
+msgid "Enter a value greater than zero."
+msgstr ""
+
+#: includes/class-campaign.php:323
+msgid "A percentage cannot exceed 100."
+msgstr ""
+
+#. translators: 1: quantity to buy, 2: quantity to pay for.
+#: includes/class-campaign.php:526
+#, php-format
+msgid "Buy %1$d Pay %2$d"
+msgstr ""
+
+#. translators: 1: quantity to buy, 2: discount such as 50%.
+#: includes/class-campaign.php:530
+#, php-format
+msgid "Buy %1$d, %2$s off the cheapest"
+msgstr ""
+
+#. translators: 1: quantity to buy, 2: free quantity.
+#: includes/class-campaign.php:570
+#, php-format
+msgid "Put %1$d campaign products in your cart and the cheapest %2$d is free. Valid once per order."
+msgid_plural "Put %1$d campaign products in your cart and the cheapest %2$d are free. Valid once per order."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: quantity to buy, 2: free quantity.
+#: includes/class-campaign.php:572
+#, php-format
+msgid "For every %1$d campaign products in your cart, the cheapest %2$d is free."
+msgid_plural "For every %1$d campaign products in your cart, the cheapest %2$d are free."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: quantity to buy, 2: discount such as 50%.
+#: includes/class-campaign.php:583
+#, php-format
+msgid "Put %1$d campaign products in your cart and get %2$s off the cheapest one. Valid once per order."
+msgstr ""
+
+#. translators: 1: quantity to buy, 2: discount such as 50%.
+#: includes/class-campaign.php:585
+#, php-format
+msgid "For every %1$d campaign products in your cart, get %2$s off the cheapest one."
+msgstr ""
+
+#. translators: 1: amount to spend, 2: discount.
+#: includes/class-campaign.php:596
+#, php-format
+msgid "Spend %1$s or more on campaign products and get %2$s off."
+msgstr ""
+
+#. translators: 1: amount to spend, 2: discount.
+#: includes/class-campaign.php:598
+#, php-format
+msgid "For every %1$s you spend on campaign products, get %2$s off."
+msgstr ""
+
+#. translators: 1: example cart total, 2: discount for it.
+#: includes/class-campaign.php:605
+#, php-format
+msgid "E.g. %1$s in the cart: %2$s off."
+msgstr ""
+
+#. translators: %s: maximum discount.
+#: includes/class-campaign.php:609
+#, php-format
+msgid "Up to %s off per order."
+msgstr ""
+
+#. translators: 1: payment method name, 2: discount such as 5%.
+#: includes/class-campaign.php:617
+#, php-format
+msgid "%1$s: %2$s off at checkout"
+msgstr ""
+
+#: includes/class-campaign.php:622
+msgid "The discount is already included in the price."
+msgstr ""
+
+#. translators: %s: campaign label.
+#: includes/class-cart.php:431
+#, php-format
+msgid "Campaign: %s"
+msgstr ""
+
+#: includes/class-cart.php:526
+msgid "Campaign:"
+msgstr ""
+
+#. translators: %s: date and time.
+#: includes/class-display.php:221
+#, php-format
+msgid "Valid until %s"
+msgstr ""
+
+#: includes/class-plugin.php:49
+msgid "CampaignSmith – Discount Campaigns for WooCommerce needs WooCommerce to be installed and active."
+msgstr ""
+
+#: includes/class-rest.php:73
+msgid "Campaign not found."
+msgstr ""
+
+#: includes/class-rest.php:163
+msgid "The campaign could not be saved."
+msgstr ""
+
+#. translators: %s: campaign name.
+#: includes/class-rest.php:211
+#, php-format
+msgid "%s (copy)"
+msgstr ""
+
+#: includes/class-rest.php:228
+msgid "Unknown action."
+msgstr ""
